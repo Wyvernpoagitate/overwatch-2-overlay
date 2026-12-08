@@ -1,0 +1,8 @@
+{
+  "name": "overwatch-2-overlay",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "9cwq-8a60"
+}
