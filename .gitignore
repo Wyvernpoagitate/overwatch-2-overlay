@@ -1,0 +1,7 @@
+# ubsw-3b0500
+*.log
+*.tsbuildinfo
+.idea/
+dist/
+node_modules/
+# zmb6-5e9f
